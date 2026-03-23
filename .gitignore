@@ -1,0 +1,20 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.user
+*.suo
+
+# .NET
+**/bin/
+**/obj/
+TestResults/
+
+# Node
+**/node_modules/
+**/dist/
+
+# Env
+.env
+.env.*
+!.env.example
